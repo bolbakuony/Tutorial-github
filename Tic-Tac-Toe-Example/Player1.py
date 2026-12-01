@@ -1,3 +1,5 @@
+#I Hamish McNaughton 000994010 edited this file for the lab project
+
 # Player1.py
 #
 # author: Stephen Adams
